@@ -1,0 +1,56 @@
+name: Sketch reels
+on:
+  push:
+    paths: ["episodes/**", "config/**", "assets/chars/**"]
+  schedule:
+    - cron: "41 1 * * *"
+  workflow_dispatch:
+    inputs:
+      only: { description: "Episode numbers, e.g. 3 or 1,2 (blank = all missing)", required: false }
+      force: { description: "Re-render even if the video exists (yes/blank)", required: false }
+concurrency:
+  group: render
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      eps: ${{ steps.p.outputs.eps }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          if [ -n "${{ github.event.inputs.only }}" ]; then echo "eps=[${{ github.event.inputs.only }}]" >> $GITHUB_OUTPUT; else echo "eps=$(python3 pipeline.py --plan)" >> $GITHUB_OUTPUT; fi
+  render:
+    needs: plan
+    if: needs.plan.outputs.eps != '[0]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        ep: ${{ fromJson(needs.plan.outputs.eps) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy requests playwright pillow opencv-python-headless
+          python -m playwright install --with-deps chromium
+          cd render && npm install --silent
+      - name: Voice and render episode ${{ matrix.ep }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ONLY: ${{ matrix.ep }}
+          FORCE: ${{ github.event.inputs.force }}
+        run: |
+          git config user.name "sketch-reel-bot"
+          git config user.email "actions@users.noreply.github.com"
+          python pipeline.py
