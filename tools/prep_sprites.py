@@ -11,9 +11,24 @@ src = sys.argv[1] if len(sys.argv) > 1 else "assets/chars"
 dst = sys.argv[2] if len(sys.argv) > 2 else "render/sprites"
 os.makedirs(dst, exist_ok=True)
 
+def _load(path):
+    """Load a tile and undo any screenshot scaling: the image is drawn 1:1 at the top-left with black to its right."""
+    im = Image.open(path).convert("RGB"); a = np.asarray(im)
+    dark = (a.max(2) < 24).mean(0)
+    w = next((x for x in range(800, a.shape[1]) if dark[x] > 0.97), 1024)
+    if abs(w - 1024) > 1:
+        im = im.resize((round(a.shape[1] * 1024 / w), round(a.shape[0] * 1024 / w)), Image.LANCZOS); a = np.asarray(im)
+    return a[:, :1024]
+
+
 def stitch(t0, t1):
-    a = np.asarray(Image.open(t0).convert("RGB")); b = np.asarray(Image.open(t1).convert("RGB"))
-    return np.concatenate([a[:779, :1024], b[534:779, :1024]])
+    a = _load(t0); b = _load(t1); h = min(a.shape[0], b.shape[0])
+    # t1 was captured scrolled by ~245 px: find the exact shift from the overlap
+    ga = a.mean(2); gb = b.mean(2)
+    d = min(range(235, 256), key=lambda d: np.abs(ga[d:h - 20] - gb[:h - 20 - d]).mean())
+    top = a[:h]; need = 1024 - h
+    out = np.concatenate([top, b[h - d:h - d + need]]) if need > 0 else top[:1024]
+    return out[:1024]
 
 def key(img, tol=16):
     h, w, _ = img.shape
