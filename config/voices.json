@@ -1,0 +1,15 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "max_s_per_100_chars": 11.0,
+  "min_s_per_100_chars": 3.0,
+  "cast": {
+    "sayantan": { "voice": "Umbriel", "style": "A dry, deadpan young Kolkata software engineer in his early thirties. Natural spoken Kolkata Bengali mixed with Indian-English office words. Understated, tired, quietly funny, never theatrical, like talking under his breath at 11 pm." },
+    "brad":     { "voice": "Zubenelgenubi", "style": "A relaxed, friendly American manager from the US Midwest, casual and upbeat, end-of-year holiday mood. Natural American English accent." },
+    "lead":     { "voice": "Sadachbia", "style": "An over-excited Kolkata IT team lead in his late thirties. Fast, delighted, Bengali mixed with English office words, sure that working through the holidays is great news." },
+    "ma":       { "voice": "Sulafat", "style": "A warm, soft-spoken Bengali mother in her sixties from Kolkata, gentle and caring, natural Kolkata Bengali." },
+    "baba":     { "voice": "Algenib", "style": "A Bengali father in his late sixties from Kolkata. Grave, slow, few words, very dry, natural Kolkata Bengali." },
+    "pishi":    { "voice": "Gacrux", "style": "A Bengali aunt in her late fifties from north Kolkata, crisp and a little competitive, eyes on her phone, natural Kolkata Bengali." },
+    "dadu":     { "voice": "Charon", "style": "A gentle retired Bengali bank officer in his seventies, a lifelong film lover. Slow, warm, wise, natural Kolkata Bengali." },
+    "friend":   { "voice": "Fenrir", "style": "A lazy, cheerful Kolkata friend in his thirties, casual Bengali with English words." }
+  }
+}

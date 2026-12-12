@@ -1,0 +1,55 @@
+{
+  "n": 1, "slug": "thik-ache", "title": "Thik Ache", "post": "2026-12-15",
+  "hook": ["Shoshurbari-r sandesh", "vs Babar verdict"],
+  "end": {"title": "Thik Ache", "sub": "Sayantan Pakrashi · sketches", "small": "Ek lok. Sob mukh."},
+  "caption": "Amar Babar dictionary-te \"thik ache\" mane... ekhon bujhlam. 🍬\n\nTag the person whose highest praise is \"thik ache\".\n\n#bengalicomedy #kolkata #nolengur #bengalifamily #sketchcomedy\n\nAnimated with AI tools · voices are AI",
+  "beats": [
+    {"set": "L", "char": "baba", "cam": {"k": 1.04, "k1": 1.12, "y": 1890},
+     "lines": [{"text": "Hmm.", "say": "হুম।"}], "pre": 0.9, "post": 0.9,
+     "fx": [{"type": "pop", "at": 0.5, "text": "?", "x": 820, "y": 500, "bg": "#4e8cff"}]},
+    {"set": "L", "char": "sayantan", "noHeadphones": true, "noDesk": true, "cam": {"k": 1.06, "y": 1900},
+     "lines": [
+       {"text": "Shoshurbari theke *nolen gurer sandesh* esheche.", "say": "শ্বশুরবাড়ি থেকে নলেন গুড়ের সন্দেশ এসেছে।"},
+       {"text": "Ekhon eta... *committee*-te ache.", "say": "এখন এটা... কমিটিতে আছে।", "expr": "smug", "fx": [{"type": "punch", "word": "committee", "dur": 1.0, "amt": 0.12}]}
+     ]},
+    {"set": "L", "char": "pishi", "cam": {"k": 1.08, "y": 1900},
+     "lines": [{"text": "Gondho ta bhaloi. Kon dokan?", "say": "গন্ধটা ভালোই। কোন দোকান?"}]},
+    {"set": "L", "char": "sayantan", "noHeadphones": true, "noDesk": true, "cam": {"k": 1.06, "y": 1900},
+     "lines": [{"text": "Oder parar dokan, Pishi. Tirish bochhorer purono.", "say": "ওদের পাড়ার দোকান, পিসি। তিরিশ বছরের পুরনো।"}]},
+    {"set": "L", "char": "pishi", "cam": {"k": 1.08, "k1": 1.16, "y": 1900},
+     "lines": [
+       {"text": "Tirish. Accha.", "say": "তিরিশ। আচ্ছা।", "after": 0.3},
+       {"text": "Amader Shyambazar-er ta *chollish*.", "say": "আমাদের শ্যামবাজারেরটা চল্লিশ।", "expr": "smug", "fx": [{"type": "punch", "word": "chollish", "dur": 1.0, "amt": 0.16}, {"type": "shake", "atEnd": 0.0, "dur": 0.4, "amt": 0.6}]}
+     ]},
+    {"set": "L", "char": "sayantan", "noHeadphones": true, "noDesk": true, "expr": "worried", "cam": {"k": 1.08, "y": 1910},
+     "lines": [
+       {"text": "O office theke phone kore jiggesh korbe, 'ki bollo sobai?'", "say": "ও অফিস থেকে ফোন করে জিজ্ঞেস করবে, কী বলল সবাই?", "expr": "worried"},
+       {"text": "Ami ki bolbo, *jani na*.", "say": "আমি কী বলব, জানি না।", "expr": "worried"}
+     ]},
+    {"set": "L", "char": "baba", "cam": {"k": 1.04, "k1": 1.3, "y": 1890, "y1": 2000}, "dur": 2.4,
+     "fx": [{"type": "pop", "at": 1.2, "text": "...", "x": 820, "y": 500, "bg": "#9aa3ad"}]},
+    {"set": "L", "char": "sayantan", "noHeadphones": true, "noDesk": true, "expr": "shocked", "cam": {"k": 1.1, "y": 1920},
+     "lines": [{"text": "Eta amar *appraisal*-er cheyeo beshi tension.", "say": "এটা আমার অ্যাপ্রেইজালের চেয়েও বেশি টেনশন।", "expr": "shocked"}]},
+    {"set": "L", "char": "baba", "cam": {"k": 1.1, "k1": 1.3, "y": 1920, "y1": 1990},
+     "lines": [
+       {"text": "Gur ta...", "say": "গুড়টা...", "after": 0.7},
+       {"text": "*thik ache.*", "say": "ঠিক আছে।", "fx": [{"type": "punch", "at": 0.0, "dur": 1.2, "amt": 0.18}, {"type": "flash", "atEnd": 0.05}, {"type": "freeze", "atEnd": 0.05, "dur": 1.0, "text": "THIK ACHE."}], "after": 1.0}
+     ]},
+    {"set": "L", "char": "sayantan", "noHeadphones": true, "noDesk": true, "expr": "exhausted", "cam": {"k": 1.06, "y": 1900},
+     "lines": [
+       {"text": "'Thik ache.'", "say": "ঠিক আছে।", "after": 0.3},
+       {"text": "Amar *biyer din*-o Baba eta-i bolechhilo.", "say": "আমার বিয়ের দিনও বাবা এটাই বলেছিল।"}
+     ]},
+    {"set": "L", "char": "pishi", "pose": "phone", "cam": {"k": 1.08, "y": 1900},
+     "lines": [
+       {"text": "Family group-e dichhi:", "say": "ফ্যামিলি গ্রুপে দিচ্ছি।"},
+       {"text": "'Bou-er bari theke sandesh. *Thik ache.*'", "say": "বউয়ের বাড়ি থেকে সন্দেশ। ঠিক আছে।", "fx": [{"type": "pop", "atEnd": 0.0, "text": "SENT ✓", "x": 760, "y": 520, "bg": "#25d366"}]}
+     ]},
+    {"set": "L", "char": "sayantan", "noHeadphones": true, "noDesk": true, "expr": "shocked", "cam": {"k": 1.08, "y": 1910}, "dur": 1.3,
+     "fx": [{"type": "pop", "at": 0.2, "text": "Box: khali!", "x": 760, "y": 500}, {"type": "shake", "at": 0.2, "dur": 0.4}]},
+    {"set": "L", "char": "baba", "cam": {"k": 1.06, "k1": 1.14, "y": 1900},
+     "lines": [{"text": "Bhalo bolle tor Pishi ar *ekta-o rakhto na*.", "say": "ভালো বললে তোর পিসি আর একটাও রাখত না।", "fx": [{"type": "punch", "word": "ekta", "dur": 1.4, "amt": 0.14}]}], "post": 0.6},
+    {"set": "L", "char": "sayantan", "noHeadphones": true, "noDesk": true, "expr": "smug", "cam": {"k": 1.06, "k1": 1.28, "y": 1900, "y1": 2020},
+     "lines": [{"text": "Tahole *biyer din*-o...", "say": "তাহলে বিয়ের দিনও...", "expr": "smug"}], "post": 1.4}
+  ]
+}

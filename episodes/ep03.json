@@ -1,0 +1,58 @@
+{
+  "n": 3, "slug": "window", "title": "Window", "post": "2026-12-19",
+  "cast": ["sayantan", "brad", "lead", "ma"],
+  "hook": ["US client chhutite gele", "amader ki hoy?"],
+  "end": {"title": "Window", "sub": "Sayantan Pakrashi · sketches", "small": "Ek lok. Sob mukh."},
+  "caption": "Ma always knows. Even when she doesn't know what Jira is. 🪟\n\nTag the colleague whose 'window' just opened.\n\n#bengalicomedy #kolkata #itlife #corporatelife #desimom #sketchcomedy\n\nAnimated with AI tools · voices are AI",
+  "beats": [
+    {"set": "B", "char": "brad", "ui": "video", "uiName": "Brad (US) · Weekly sync", "cam": {"k": 1.08, "y": 1900, "k1": 1.12},
+     "lines": [
+       {"text": "Okay folks, that's a wrap. I'm out till January fourth.", "expr": "happy"},
+       {"text": "Do NOT email me.", "fx": [{"type": "shake", "at": 0.1, "dur": 0.35, "amt": 0.7}], "after": 0.35},
+       {"text": "I *mean* it, Sayantan.", "expr": "smug", "fx": [{"type": "punch", "word": "mean", "dur": 0.9, "amt": 0.16}]}
+     ]},
+    {"set": "A", "char": "sayantan", "ui": "clock", "clock": "10:47 pm", "cam": {"k": 1.04, "y": 1880},
+     "lines": [{"text": "Of course, Brad. Merry Christmas.", "expr": "happy"}]},
+    {"set": "B", "char": "brad", "ui": "video", "uiName": "Brad (US) · Weekly sync", "cam": {"k": 1.08, "y": 1900, "k1": 1.12}, "ended": "end",
+     "lines": [{"text": "Take a break, man. You guys work too hard.", "expr": "happy"}], "post": 1.0},
+    {"set": "A", "char": "sayantan", "ui": "clock", "clock": "10:49 pm", "noHeadphones": true, "lean": 10, "expr": "smug", "cam": {"k": 1.04, "y": 1880},
+     "dur": 1.6, "buzz": 1.1, "fx": [{"type": "shake", "at": 1.1, "dur": 0.7}]},
+    {"set": "A", "char": "sayantan", "noHeadphones": true, "expr": "shocked", "cam": {"k": 1.04, "y": 1880}, "dur": 1.0,
+     "fx": [{"type": "pop", "at": 0.15, "text": "!", "x": 830, "y": 470}]},
+    {"set": "C", "char": "lead", "ui": "phone", "uiName": "Team Lead", "uiSub": "Video call · 10:50 pm", "tilt": 0.06, "cam": {"k": 1.3, "y": 2010, "k1": 1.34},
+     "lines": [
+       {"text": "Sayantan! Shunlam client *chhuti-te* jacche.", "say": "সায়ন্তন! শুনলাম ক্লায়েন্ট ছুটিতে যাচ্ছে।", "expr": "excited"},
+       {"text": "Two weeks, kono interruption nei.", "say": "টু উইকস, কোনো ইন্টারাপশন নেই।", "expr": "excited"},
+       {"text": "Puro *backlog* ta clear kore felbo.", "say": "পুরো ব্যাকলগটা ক্লিয়ার করে ফেলব।", "expr": "excited", "fx": [{"type": "punch", "word": "backlog", "dur": 1.6, "amt": 0.1}]}
+     ]},
+    {"set": "A", "char": "sayantan", "noHeadphones": true, "expr": "worried", "cam": {"k": 1.04, "y": 1880},
+     "lines": [{"text": "Da, Brad to bollo 'take a break'.", "say": "দা, ব্র্যাড তো বলল, টেক আ ব্রেক।", "expr": "worried", "fx": [{"type": "pop", "at": 0.3, "text": "?", "x": 840, "y": 520, "bg": "#4e8cff"}]}]},
+    {"set": "C", "char": "lead", "ui": "phone", "uiName": "Team Lead", "uiSub": "Video call · 10:51 pm", "tilt": -0.05, "cam": {"k": 1.3, "y": 2010, "k1": 1.4},
+     "lines": [
+       {"text": "Haan. Oder break.", "say": "হ্যাঁ। ওদের ব্রেক।", "expr": "smug", "after": 0.3},
+       {"text": "Amader... *window.*", "say": "আমাদের... উইন্ডো।", "expr": "smug",
+        "fx": [{"type": "punch", "word": "window", "dur": 1.4, "amt": 0.18}, {"type": "flash", "atEnd": -0.1}, {"type": "freeze", "atEnd": -0.1, "dur": 1.0, "text": "WINDOW."}], "after": 1.0}
+     ]},
+    {"set": "C", "char": "lead", "ui": "phone", "uiName": "Team Lead", "uiSub": "Video call · 10:52 pm", "cam": {"k": 1.3, "y": 2010, "k1": 1.34},
+     "lines": [
+       {"text": "Ar 25 tarikh-e ekta chhotto sync rakhchi.", "say": "আর পঁচিশ তারিখে একটা ছোট্ট সিঙ্ক রাখছি।", "expr": "happy"},
+       {"text": "Ek ghonta. *Christmas special.*", "say": "এক ঘণ্টা। ক্রিসমাস স্পেশাল।", "expr": "smug", "fx": [{"type": "punch", "word": "Christmas", "dur": 1.0, "amt": 0.12}]}
+     ]},
+    {"set": "A", "char": "sayantan", "noHeadphones": true, "cam": {"k": 1.04, "k1": 1.22, "y": 1880, "y1": 1990}, "dur": 1.8,
+     "fx": [{"type": "pop", "at": 0.9, "text": "...", "x": 820, "y": 500, "bg": "#9aa3ad"}]},
+    {"set": "M", "char": "ma", "cam": {"k": 1.06, "y": 1900},
+     "lines": [{"text": "Hyan re, tor saheb-der chhuti shuru holo?", "say": "হ্যাঁ রে, তোর সাহেবদের ছুটি শুরু হল?"}]},
+    {"set": "A", "char": "sayantan", "noHeadphones": true, "cam": {"k": 1.04, "y": 1880},
+     "lines": [{"text": "Haan, Ma.", "say": "হ্যাঁ, মা।"}]},
+    {"set": "M", "char": "ma", "cam": {"k": 1.08, "y": 1910},
+     "lines": [{"text": "Tahole tor-o chhuti?", "say": "তাহলে তোরও ছুটি?"}]},
+    {"set": "A", "char": "sayantan", "noHeadphones": true, "expr": "worried", "cam": {"k": 1.1, "y": 1920},
+     "lines": [{"text": "Na, Ma. Amar... *window.*", "say": "না, মা। আমার... উইন্ডো।", "fx": [{"type": "punch", "word": "window", "dur": 1.0, "amt": 0.12}]}], "post": 0.6},
+    {"set": "M", "char": "ma", "cam": {"k": 1.06, "y": 1900},
+     "lines": [
+       {"text": "O. *Window* ta bondho kore boshis.", "say": "ও। উইন্ডোটা বন্ধ করে বসিস।"},
+       {"text": "Thanda porchhe.", "say": "ঠান্ডা পড়ছে।"}
+     ]},
+    {"set": "A", "char": "sayantan", "noHeadphones": true, "expr": "exhausted", "pose": "facepalm", "cam": {"k": 1.06, "k1": 1.3, "y": 1890, "y1": 2050}, "dur": 1.6}
+  ]
+}

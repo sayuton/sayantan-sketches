@@ -1,0 +1,6 @@
+build/
+render/sprites/
+render/bg/
+render/node_modules/
+__pycache__/
+*.tmp.wav

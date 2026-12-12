@@ -1,0 +1,63 @@
+{
+  "n": 2, "slug": "line", "title": "Line", "post": "2026-12-17",
+  "hook": ["Festival-er line-e", "office call. Mute-e."],
+  "end": {"title": "Line", "sub": "Sayantan Pakrashi · sketches", "small": "Ek lok. Sob mukh."},
+  "caption": "Line-e dariye thakle porda ta kachhe ase na. Hete jete hoy. 🎬\n\nKIFF week. Tag the friend who's \"on mute\" in every queue.\n\n#kiff #kolkata #bengalicomedy #itlife #cinema #sketchcomedy\n\nAnimated with AI tools · voices are AI",
+  "beats": [
+    {"set": "Q", "char": "sayantan", "noHeadphones": true, "noDesk": true, "pose": "phone", "cam": {"k": 1.06, "y": 1900},
+     "lines": [
+       {"text": "Yes Brad, I'm here.", "say": "Yes Brad, I'm here."},
+       {"text": "Network ta ektu... *bohu lok*.", "say": "নেটওয়ার্কটা একটু... বহু লোক।"}
+     ]},
+    {"set": "Q", "char": "dadu", "cam": {"k": 1.06, "y": 1900},
+     "lines": [{"text": "Office-er call? *Cinema*-r line-e?", "say": "অফিসের কল? সিনেমার লাইনে?", "fx": [{"type": "pop", "at": 0.4, "text": "?", "x": 820, "y": 500, "bg": "#4e8cff"}]}]},
+    {"set": "Q", "char": "sayantan", "noHeadphones": true, "noDesk": true, "expr": "smug", "cam": {"k": 1.06, "y": 1900},
+     "lines": [
+       {"text": "Mute-e achi, Dadu.", "say": "মিউটে আছি, দাদু।"},
+       {"text": "Ami majhe majhe shudhu *'makes sense'* boli.", "say": "আমি মাঝে মাঝে শুধু মেকস সেন্স বলি।", "fx": [{"type": "punch", "word": "makes", "dur": 1.0, "amt": 0.1}]},
+       {"text": "Baki ta ora nije bujhe nay.", "say": "বাকিটা ওরা নিজে বুঝে নেয়।"}
+     ]},
+    {"set": "Q", "char": "dadu", "cam": {"k": 1.06, "y": 1900}, "lines": [{"text": "Ki chhobi?", "say": "কী ছবি?"}]},
+    {"set": "Q", "char": "sayantan", "noHeadphones": true, "noDesk": true, "cam": {"k": 1.06, "y": 1900},
+     "lines": [{"text": "Jani na. Ekta Irish chhobi. Jeta-r ticket pelam.", "say": "জানি না। একটা আইরিশ ছবি। যেটার টিকিট পেলাম।"}]},
+    {"set": "Q", "char": "dadu", "cam": {"k": 1.06, "k1": 1.14, "y": 1900},
+     "lines": [
+       {"text": "Bhalo. Na jene dhoka-i asol *festival*.", "say": "ভালো। না জেনে ঢোকাই আসল ফেস্টিভ্যাল।"},
+       {"text": "Ami tirish bochhor dhore ei line-e dari.", "say": "আমি তিরিশ বছর ধরে এই লাইনে দাঁড়াই।"}
+     ]},
+    {"set": "Q", "char": "dadu", "cam": {"k": 1.14, "k1": 1.34, "y": 1930, "y1": 2010},
+     "lines": [
+       {"text": "Tumi chhobi dekhte asoni.", "say": "তুমি ছবি দেখতে আসোনি।", "after": 0.8},
+       {"text": "Tumi *chhobi-te thakte* chao.", "say": "তুমি ছবিতে থাকতে চাও।", "fx": [{"type": "punch", "word": "chhobi", "dur": 1.4, "amt": 0.16}, {"type": "flash", "atEnd": 0.05}, {"type": "freeze", "atEnd": 0.05, "dur": 1.0, "text": "CHHOBI-TE."}], "after": 1.0}
+     ]},
+    {"set": "Q", "char": "sayantan", "noHeadphones": true, "noDesk": true, "expr": "laughing", "cam": {"k": 1.06, "y": 1900},
+     "lines": [{"text": "Na na, ami software engineer—", "say": "না না, আমি সফটওয়্যার ইঞ্জিনিয়ার—"}], "post": 0.8},
+    {"set": "Q", "char": "sayantan", "noHeadphones": true, "noDesk": true, "cam": {"k": 1.08, "k1": 1.26, "y": 1910, "y1": 1990}, "quiet": true,
+     "lines": [
+       {"text": "Sara din onyer kotha boli, Dadu.", "say": "সারা দিন অন্যের কথা বলি, দাদু।"},
+       {"text": "Client-er kotha, manager-er kotha.", "say": "ক্লায়েন্টের কথা, ম্যানেজারের কথা।"},
+       {"text": "'Makes sense.' 'Noted.' 'Will do.'", "say": "Makes sense. Noted. Will do."},
+       {"text": "Ekbar... *nijer kotha* bolte chai.", "say": "একবার... নিজের কথা বলতে চাই।", "gap": 0.6},
+       {"text": "Onyo karo mukh diye.", "say": "অন্য কারও মুখ দিয়ে।", "after": 1.0}
+     ]},
+    {"set": "Q", "char": "dadu", "cam": {"k": 1.06, "k1": 1.2, "y": 1900, "y1": 1960},
+     "lines": [
+       {"text": "Ami bank-e chhilam. Choutrish bochhor.", "say": "আমি ব্যাঙ্কে ছিলাম। চৌত্রিশ বছর।"},
+       {"text": "Protibar ei line-e dariye bhabtam, porer bochhor.", "say": "প্রতিবার এই লাইনে দাঁড়িয়ে ভাবতাম, পরের বছর।", "after": 0.5},
+       {"text": "Porer bochhor ta ase na, baba.", "say": "পরের বছরটা আসে না, বাবা।"},
+       {"text": "*Line ta ase.*", "say": "লাইনটা আসে।", "gap": 0.7, "after": 0.8}
+     ]},
+    {"set": "Q", "char": "sayantan", "noHeadphones": true, "noDesk": true, "pose": "phone", "cam": {"k": 1.06, "y": 1900}, "dur": 1.2,
+     "fx": [{"type": "shake", "at": 0.15, "dur": 0.6}, {"type": "pop", "at": 0.2, "text": "BZZT", "x": 780, "y": 500}]},
+    {"set": "B", "char": "brad", "ui": "video", "uiName": "Brad (US) · Sprint review", "cam": {"k": 1.08, "y": 1900, "k1": 1.12},
+     "lines": [
+       {"text": "Sayantan? You've been on mute *twenty minutes*."},
+       {"text": "Anything to add?"}
+     ]},
+    {"set": "Q", "char": "sayantan", "noHeadphones": true, "noDesk": true, "cam": {"k": 1.06, "k1": 1.24, "y": 1900, "y1": 1990},
+     "lines": [
+       {"text": "Yes, Brad.", "after": 0.6},
+       {"text": "I have *something to add.*", "fx": [{"type": "punch", "word": "something", "dur": 1.6, "amt": 0.14}]}
+     ], "post": 1.2}
+  ]
+}
