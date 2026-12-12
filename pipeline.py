@@ -8,9 +8,16 @@ For every episodes/epNN.json without videos/epNN.mp4:
 Voice requests that fail (e.g. the free daily limit) are skipped and retried on the next run.
 """
 import base64, glob, json, os, subprocess, sys, time, wave, random
-import requests
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+if "--plan" in sys.argv:  # episode numbers that still need a video (runs before any third-party import)
+    todo = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "episodes/ep*.json"))):
+        n = json.load(open(f, encoding="utf-8"))["n"]
+        if not os.path.exists(os.path.join(ROOT, f"videos/ep{n:02d}.mp4")): todo.append(n)
+    print(json.dumps(sorted(set(todo)) or [0])); sys.exit(0)
+
+import requests
 sys.path.insert(0, os.path.join(ROOT, "render")); sys.path.insert(0, os.path.join(ROOT, "tools"))
 import sketch
 from align import split
@@ -163,10 +170,6 @@ def run(ep, clips):
     r = subprocess.run([sys.executable, "build.py", tlp, vid, "--audio", mix], cwd=os.path.join(ROOT, "render"))
     return r.returncode == 0 and os.path.exists(vid), vid, tl
 
-
-if "--plan" in sys.argv:
-    todo = [e["n"] for e in episodes() if not os.path.exists(os.path.join(ROOT, f"videos/ep{e['n']:02d}.mp4"))]
-    print(json.dumps(sorted(set(todo)) or [0])); sys.exit(0)
 
 subprocess.run([sys.executable, os.path.join(ROOT, "tools/prep_sprites.py"), os.path.join(ROOT, "assets/chars"), SPR], check=True)
 only = os.environ.get("ONLY")
